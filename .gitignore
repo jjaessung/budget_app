@@ -1,0 +1,28 @@
+# Publish only the root README among Markdown files.
+*.[mM][dD]
+!/README.md
+
+# Python caches and local test artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.test-*/
+.cli-test-*/
+*.tmp
+.venv/
+venv/
+
+# Local ledger data, backups, and generated CSV exports.
+/data/
+/sample_data/
+/restored_data/
+/export.csv
+/period.csv
+/sample_export.csv
+
+# Local environment and agent configuration.
+.env
+.env.*
+.aws/
+.codex/
+.agents/
